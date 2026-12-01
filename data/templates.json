@@ -1,0 +1,690 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Plus Jakarta Sans",
+      "displayFontFamily": "Plus Jakarta Sans"
+    },
+    "Footer": {
+      "logo": "/main logo/footer logo.webp",
+      "logoAlt": "Packora — Packaging & Paper Solutions",
+      "description": "Your trusted partner for high-quality, custom packaging and paper solutions across industries.",
+      "quickLinksTitle": "Quick Links",
+      "quickLinks": [
+        {
+          "id": "fl-home",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "id": "fl-about",
+          "label": "About Us",
+          "href": "/#about"
+        },
+        {
+          "id": "fl-products",
+          "label": "Our Products",
+          "href": "/#products"
+        },
+        {
+          "id": "fl-why",
+          "label": "Why Choose Us",
+          "href": "/#why-choose-us"
+        },
+        {
+          "id": "fl-industries",
+          "label": "Industries",
+          "href": "/#industries"
+        },
+        {
+          "id": "fl-testimonials",
+          "label": "Testimonials",
+          "href": "/#testimonials"
+        },
+        {
+          "id": "fl-faqs",
+          "label": "FAQs",
+          "href": "/#faqs"
+        },
+        {
+          "id": "fl-contact",
+          "label": "Contact Us",
+          "href": "/#contact"
+        }
+      ],
+      "moreLinksTitle": "Quick Links",
+      "moreLinks": [],
+      "contactInfoTitle": "Get In Touch",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "address": "123 Main St, New York, NY, USA",
+      "socialLinks": [
+        {
+          "id": "soc-fb",
+          "platform": "facebook",
+          "label": "Facebook",
+          "href": "https://facebook.com"
+        },
+        {
+          "id": "soc-ig",
+          "platform": "instagram",
+          "label": "Instagram",
+          "href": "https://instagram.com"
+        },
+        {
+          "id": "soc-in",
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "href": "https://linkedin.com"
+        },
+        {
+          "id": "soc-yt",
+          "platform": "youtube",
+          "label": "YouTube",
+          "href": "https://youtube.com"
+        }
+      ],
+      "followLabel": "Follow Us:",
+      "copyright": "© 2026 Packora. All Rights Reserved.",
+      "poweredByPrefix": "Powered By",
+      "poweredByLabel": "Lestow",
+      "poweredByHref": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "PackagingPaper": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "PackagingPaperHeader2": {
+              "logo": "/main logo/header logo.webp",
+              "logoAlt": "Packora — Packaging & Paper Solutions",
+              "phone": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "socialLinks": [
+                {
+                  "id": "hdr-fb",
+                  "platform": "facebook",
+                  "label": "Facebook",
+                  "href": "https://facebook.com"
+                },
+                {
+                  "id": "hdr-ig",
+                  "platform": "instagram",
+                  "label": "Instagram",
+                  "href": "https://instagram.com"
+                },
+                {
+                  "id": "hdr-in",
+                  "platform": "linkedin",
+                  "label": "LinkedIn",
+                  "href": "https://linkedin.com"
+                },
+                {
+                  "id": "hdr-yt",
+                  "platform": "youtube",
+                  "label": "YouTube",
+                  "href": "https://youtube.com"
+                }
+              ],
+              "navLinks": [
+                {
+                  "id": "nav-home",
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "id": "nav-about",
+                  "label": "About Us",
+                  "href": "/#about"
+                },
+                {
+                  "id": "nav-products",
+                  "label": "Our Products",
+                  "href": "/#products"
+                },
+                {
+                  "id": "nav-why",
+                  "label": "Why Choose Us",
+                  "href": "/#why-choose-us"
+                },
+                {
+                  "id": "nav-industries",
+                  "label": "Industries",
+                  "href": "/#industries"
+                },
+                {
+                  "id": "nav-testimonials",
+                  "label": "Testimonials",
+                  "href": "/#testimonials"
+                },
+                {
+                  "id": "nav-faqs",
+                  "label": "FAQs",
+                  "href": "/#faqs"
+                }
+              ],
+              "ctaLabel": "Contact Us",
+              "ctaHref": "/#contact",
+              "mobileMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "PackagingPaperHero2": {
+              "prevLabel": "Previous slide",
+              "nextLabel": "Next slide",
+              "slides": [
+                {
+                  "id": "hero-slide-1",
+                  "eyebrow": "Reliable & Eco-Friendly",
+                  "titleLine1": "Packaging & Paper",
+                  "titleLine2": "Solutions",
+                  "description": "High-quality, durable and customizable packaging & paper products for your business needs.",
+                  "features": [
+                    {
+                      "id": "hf-1-1",
+                      "icon": "leaf",
+                      "label": "Sustainable Materials"
+                    },
+                    {
+                      "id": "hf-1-2",
+                      "icon": "shield",
+                      "label": "Premium Quality"
+                    },
+                    {
+                      "id": "hf-1-3",
+                      "icon": "layers",
+                      "label": "Custom Packaging"
+                    },
+                    {
+                      "id": "hf-1-4",
+                      "icon": "truck",
+                      "label": "On-Time Delivery"
+                    }
+                  ],
+                  "ctaLabel": "Get a Quote",
+                  "ctaHref": "/#contact",
+                  "image": "/hero/packora-hero-cartons.webp",
+                  "imageAlt": "Custom kraft corrugated packaging box on a clean studio surface"
+                },
+                {
+                  "id": "hero-slide-2",
+                  "eyebrow": "Heavy-Duty & Recyclable",
+                  "titleLine1": "Corrugated Boxes",
+                  "titleLine2": "Kraft Cartons",
+                  "description": "Engineered for maximum protection during shipping, warehousing, and retail distribution.",
+                  "features": [
+                    {
+                      "id": "hf-2-1",
+                      "icon": "leaf",
+                      "label": "100% Recyclable"
+                    },
+                    {
+                      "id": "hf-2-2",
+                      "icon": "shield",
+                      "label": "High Burst Strength"
+                    },
+                    {
+                      "id": "hf-2-3",
+                      "icon": "layers",
+                      "label": "Custom Dimensions"
+                    },
+                    {
+                      "id": "hf-2-4",
+                      "icon": "truck",
+                      "label": "Bulk Dispatch"
+                    }
+                  ],
+                  "ctaLabel": "Get a Quote",
+                  "ctaHref": "/#contact",
+                  "image": "/hero/packora-hero-corrugated.webp",
+                  "imageAlt": "Open corrugated cardboard box showing fluted inner layers"
+                },
+                {
+                  "id": "hero-slide-3",
+                  "eyebrow": "Retail & Food-Grade",
+                  "titleLine1": "Eco Paper Bags",
+                  "titleLine2": "Carry Wraps",
+                  "description": "Stylish, sturdy, and biodegradable paper bags crafted for retail, food service, and gifting.",
+                  "features": [
+                    {
+                      "id": "hf-3-1",
+                      "icon": "leaf",
+                      "label": "Biodegradable"
+                    },
+                    {
+                      "id": "hf-3-2",
+                      "icon": "shield",
+                      "label": "Reinforced Handles"
+                    },
+                    {
+                      "id": "hf-3-3",
+                      "icon": "layers",
+                      "label": "Brand Printing"
+                    },
+                    {
+                      "id": "hf-3-4",
+                      "icon": "truck",
+                      "label": "Fast Turnaround"
+                    }
+                  ],
+                  "ctaLabel": "Get a Quote",
+                  "ctaHref": "/#contact",
+                  "image": "/hero/packora-hero-bags.webp",
+                  "imageAlt": "Crisp eco-friendly paper carry bags held ready for retail delivery"
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "PackagingPaperAboutUs2": {
+              "eyebrow": "About Us",
+              "titleLine1": "Your Trusted Partner in",
+              "titleLine2": "Packaging & Paper Solutions",
+              "description": "Packora is a leading manufacturer and supplier of high-quality packaging and paper products. With deep industry expertise and a commitment to sustainability, we provide durable, cost-effective and customized solutions for businesses across various industries.",
+              "image": "/about/packora-paper-mill.webp",
+              "imageAlt": "Industrial paper roll manufacturing conveyor line at Packora facility",
+              "productsImage": "/mission/packora-packaging-products.webp",
+              "productsImageAlt": "Stacked brown corrugated shipping boxes ready for dispatch"
+            }
+          }
+        },
+        "MissionVision": {
+          "variants": {
+            "PackagingPaperMissionVision2": {
+              "items": [
+                {
+                  "id": "mv-vision",
+                  "icon": "eye",
+                  "variant": "vision",
+                  "title": "Our Vision",
+                  "description": "To be a leading and trusted packaging & paper solutions provider, recognized for innovation, quality and sustainable practices."
+                },
+                {
+                  "id": "mv-mission",
+                  "icon": "target",
+                  "variant": "mission",
+                  "title": "Our Mission",
+                  "description": "To deliver high-quality, eco-friendly and cost-effective packaging & paper products that help businesses grow while reducing environmental impact."
+                }
+              ]
+            }
+          }
+        },
+        "Products": {
+          "variants": {
+            "PackagingPaperProducts2": {
+              "eyebrow": "Our Products",
+              "title": "Our Packaging & Paper Products",
+              "items": [
+                {
+                  "id": "prod-corrugated",
+                  "title": "Corrugated Boxes",
+                  "image": "/products/packora-prod-corrugated.webp",
+                  "imageAlt": "Corrugated cardboard shipping boxes"
+                },
+                {
+                  "id": "prod-kraft",
+                  "title": "Kraft Paper",
+                  "image": "/products/packora-prod-kraft.webp",
+                  "imageAlt": "Natural brown kraft paper sheet"
+                },
+                {
+                  "id": "prod-bags",
+                  "title": "Paper Bags",
+                  "image": "/products/packora-prod-bags.webp",
+                  "imageAlt": "Eco-friendly kraft paper carry bags"
+                },
+                {
+                  "id": "prod-custom",
+                  "title": "Custom Packaging",
+                  "image": "/products/packora-prod-custom.webp",
+                  "imageAlt": "Custom printed kraft packaging box"
+                },
+                {
+                  "id": "prod-rolls",
+                  "title": "Paper Rolls",
+                  "image": "/products/packora-prod-rolls.webp",
+                  "imageAlt": "Industrial and commercial paper rolls"
+                },
+                {
+                  "id": "prod-food",
+                  "title": "Food Packaging",
+                  "image": "/products/packora-prod-food.webp",
+                  "imageAlt": "Eco-friendly kraft food packaging containers"
+                }
+              ],
+              "highlights": [
+                {
+                  "id": "ph-durable",
+                  "icon": "shield",
+                  "label": "Durable & Safe"
+                },
+                {
+                  "id": "ph-eco",
+                  "icon": "recycle",
+                  "label": "Eco-Friendly"
+                },
+                {
+                  "id": "ph-cost",
+                  "icon": "layers",
+                  "label": "Cost-Effective"
+                },
+                {
+                  "id": "ph-sizes",
+                  "icon": "ruler",
+                  "label": "Custom Sizes"
+                },
+                {
+                  "id": "ph-bulk",
+                  "icon": "truck",
+                  "label": "Bulk Supply"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "PackagingPaperWhyChooseUs2": {
+              "eyebrow": "Our Strength",
+              "titlePart1": "Why Choose",
+              "titlePart2": "Packora?",
+              "description": "We deliver reliable, sustainable and cost-effective packaging & paper solutions that add value to your business.",
+              "items": [
+                {
+                  "id": "wcu-quality",
+                  "icon": "shield",
+                  "title": "Superior Quality",
+                  "description": "Strong, durable and reliable packaging solutions.",
+                  "featured": false
+                },
+                {
+                  "id": "wcu-eco",
+                  "icon": "leaf",
+                  "title": "Eco-Friendly",
+                  "description": "Sustainable and recyclable paper materials.",
+                  "featured": true
+                },
+                {
+                  "id": "wcu-custom",
+                  "icon": "settings",
+                  "title": "Customizable",
+                  "description": "Tailored sizes, designs and printing for your brand.",
+                  "featured": false
+                },
+                {
+                  "id": "wcu-pricing",
+                  "icon": "coins",
+                  "title": "Affordable Pricing",
+                  "description": "Best quality products at competitive prices.",
+                  "featured": false
+                }
+              ],
+              "bannerImage": "/strength/packora-strength-banner.png",
+              "bannerImageAlt": "Assorted Packora corrugated boxes, kraft paper rolls, and paper shopping bags"
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "PackagingPaperServices2": {
+              "eyebrow": "Industries We Serve",
+              "titleLine1": "Delivering Packaging",
+              "titleLine2": "Solutions Across",
+              "titleAccent": "Industries",
+              "description": "Our packaging & paper solutions cater to a wide range of industries, ensuring quality, safety and sustainability for every need.",
+              "prevLabel": "Previous industries",
+              "nextLabel": "Next industries",
+              "items": [
+                {
+                  "id": "ind-food",
+                  "icon": "utensils",
+                  "title": "Food & Beverage",
+                  "image": "/industries/packora-ind-food.webp",
+                  "imageAlt": "Eco-friendly kraft food packaging containers and paper carry bag"
+                },
+                {
+                  "id": "ind-retail",
+                  "icon": "cart",
+                  "title": "Retail",
+                  "image": "/industries/packora-ind-retail.webp",
+                  "imageAlt": "Brown kraft paper shopping bags with twisted handles"
+                },
+                {
+                  "id": "ind-ecommerce",
+                  "icon": "laptop",
+                  "title": "E-commerce",
+                  "image": "/industries/packora-ind-ecommerce.webp",
+                  "imageAlt": "Sturdy kraft corrugated box for e-commerce shipping"
+                },
+                {
+                  "id": "ind-pharma",
+                  "icon": "pharma",
+                  "title": "Pharmaceutical",
+                  "image": "/industries/packora-ind-pharma.webp",
+                  "imageAlt": "Pharmaceutical bottle packaging solution"
+                },
+                {
+                  "id": "ind-manufacturing",
+                  "icon": "factory",
+                  "title": "Manufacturing",
+                  "image": "/industries/packora-ind-manufacturing.webp",
+                  "imageAlt": "Industrial paper roll manufacturing facility"
+                },
+                {
+                  "id": "ind-logistics",
+                  "icon": "package",
+                  "title": "Logistics",
+                  "image": "/industries/packora-ind-logistics.webp",
+                  "imageAlt": "Corrugated logistics and warehousing box"
+                }
+              ]
+            }
+          }
+        },
+        "Process": {
+          "variants": {
+            "PackagingPaperProcess2": {
+              "eyebrow": "Our Process",
+              "titlePart1": "How It",
+              "titlePart2": "Works?",
+              "steps": [
+                {
+                  "id": "proc-1",
+                  "stepNumber": "1",
+                  "icon": "clipboard",
+                  "title": "Share Your Requirement",
+                  "description": "Tell us your packaging needs, quantity and specifications."
+                },
+                {
+                  "id": "proc-2",
+                  "stepNumber": "2",
+                  "icon": "monitor",
+                  "title": "Get a Custom Solution",
+                  "description": "Our team designs the right packaging solution and shares a quick quote."
+                },
+                {
+                  "id": "proc-3",
+                  "stepNumber": "3",
+                  "icon": "settings",
+                  "title": "Manufacturing",
+                  "description": "Once approved, we start production with strict quality control."
+                },
+                {
+                  "id": "proc-4",
+                  "stepNumber": "4",
+                  "icon": "truck",
+                  "title": "Delivery to You",
+                  "description": "Your order is carefully packed and delivered on time to your location."
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "PackagingPaperTestimonials2": {
+              "eyebrow": "Testimonials",
+              "titlePart1": "What Our Clients Say",
+              "titlePart2": "About Us",
+              "items": [
+                {
+                  "id": "test-1",
+                  "name": "Rahul Mehta",
+                  "role": "Business Owner",
+                  "quote": "Packora has been our trusted packaging partner for over a year. The product quality, customization options, and on-time delivery are always excellent. Their team is professional, responsive, and truly understands our business needs.",
+                  "rating": 5,
+                  "avatar": "/testimonials/packora-avatar-1.webp",
+                  "avatarAlt": "Rahul Mehta portrait"
+                },
+                {
+                  "id": "test-2",
+                  "name": "Priya Nair",
+                  "role": "Operations Manager",
+                  "quote": "Switching to Packora's eco-friendly corrugated boxes helped us cut shipping damage to zero while meeting our sustainability goals. Their custom sizing and fast dispatch keep our supply chain moving smoothly.",
+                  "rating": 5,
+                  "avatar": "/testimonials/packora-avatar-2.webp",
+                  "avatarAlt": "Priya Nair portrait"
+                },
+                {
+                  "id": "test-3",
+                  "name": "Ananya Sharma",
+                  "role": "Retail Brand Founder",
+                  "quote": "Our customers love the sturdy kraft paper bags and custom-printed packaging from Packora. Every batch arrives with consistent print clarity and strong handles at very competitive pricing.",
+                  "rating": 5,
+                  "avatar": "/testimonials/packora-avatar-3.webp",
+                  "avatarAlt": "Ananya Sharma portrait"
+                },
+                {
+                  "id": "test-4",
+                  "name": "Vikram Patel",
+                  "role": "Supply Chain Head",
+                  "quote": "Reliable bulk supply and consistent paper GSM quality make Packora stand out. Their team handles custom orders effortlessly and always delivers right on schedule.",
+                  "rating": 5,
+                  "avatar": "/testimonials/packora-avatar-4.webp",
+                  "avatarAlt": "Vikram Patel portrait"
+                },
+                {
+                  "id": "test-5",
+                  "name": "Arjun Kapoor",
+                  "role": "Food & Beverage Director",
+                  "quote": "Packora's food-grade kraft containers keep our takeaway meals fresh and leak-free. Their sustainable packaging solutions elevated our brand presentation immediately.",
+                  "rating": 5,
+                  "avatar": "/testimonials/packora-avatar-5.webp",
+                  "avatarAlt": "Arjun Kapoor portrait"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "PackagingPaperFaq2": {
+              "eyebrow": "FAQs",
+              "titlePart1": "Frequently Asked",
+              "titlePart2": "Questions",
+              "description": "Find quick answers to common questions about our packaging and paper products.",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "What types of packaging products do you offer?",
+                  "answer": "We offer a wide range of packaging and paper products, including corrugated boxes, kraft paper, paper bags, custom packaging, and eco-friendly solutions."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "Can you provide custom packaging with our brand logo?",
+                  "answer": "Yes, we offer full customization including custom sizes, die-cut shapes, kraft or matte finishes, and high-precision brand logo printing."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "Are your packaging materials eco-friendly and recyclable?",
+                  "answer": "All our kraft paper, corrugated cartons, and paper bags are made from 100% recyclable, biodegradable, and responsibly sourced materials."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "What is the minimum order quantity (MOQ)?",
+                  "answer": "Our MOQ depends on the product type and customization level, starting from small batches for standard sizes and flexible bulk tiers for custom prints."
+                },
+                {
+                  "id": "faq-5",
+                  "question": "How long does it take to deliver an order?",
+                  "answer": "Standard orders are dispatched within 3–5 business days, while custom-printed packaging orders typically ship within 7–10 business days."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "PackagingPaperContact2": {
+              "eyebrow": "Contact Us",
+              "titlePart1": "Get in Touch",
+              "titlePart2": "With Us",
+              "description": "Have a question or need a custom packaging solution? Fill out the form below, and our team will get back to you soon.",
+              "image": "/contact/packora-contact-boxes.webp",
+              "imageAlt": "Stacked brown corrugated packaging boxes ready for dispatch",
+              "namePlaceholder": "Your Name",
+              "emailPlaceholder": "Your Email",
+              "phonePlaceholder": "Your Phone",
+              "companyPlaceholder": "Company Name",
+              "messagePlaceholder": "Your Message",
+              "submitLabel": "Send Message",
+              "successTitle": "Message Sent Successfully",
+              "successMessage": "Thank you for reaching out to Packora. Our packaging specialists will contact you shortly.",
+              "resetLabel": "Send Another Message"
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "PackagingPaperHero2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "PackagingPaperAboutUs2"
+        },
+        {
+          "key": "Products",
+          "component": "PackagingPaperProducts2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "PackagingPaperWhyChooseUs2"
+        },
+        {
+          "key": "Services",
+          "component": "PackagingPaperServices2"
+        },
+        {
+          "key": "Process",
+          "component": "PackagingPaperProcess2"
+        },
+        {
+          "key": "Testimonials",
+          "component": "PackagingPaperTestimonials2"
+        },
+        {
+          "key": "Faq",
+          "component": "PackagingPaperFaq2"
+        },
+        {
+          "key": "Contact",
+          "component": "PackagingPaperContact2"
+        }
+      ]
+    }
+  }
+}

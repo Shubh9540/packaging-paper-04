@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Packora — Deep Forest Green, Warm Kraft Brown & Soft Cream */
+  --color-primary: #114b27;
+  --color-primary-dark: #092e17;
+  --color-primary-deep: #0c3b1e;
+  --color-primary-hover: #186034;
+  --color-primary-soft: #eef5f0;
+
+  /* Warm Kraft / Amber Brown Accent */
+  --color-accent: #a6631c;
+
+  /* Typography Colors */
+  --color-heading: #102a1a;
+  --color-text: #4a554e;
+  --color-text-muted: #6b756e;
+
+  /* Crisp White & Warm Cream Surfaces */
+  --color-bg-main: #ffffff;
+  --color-bg-soft: #faf7f2;
+  --color-card: #ffffff;
+  --color-border: #e5e0d8;
+  --color-shadow: rgba(17, 75, 39, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  scroll-padding-top: 96px;
+}
+
+body {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow-x: clip;
+  position: relative;
+  color: var(--color-text);
+  background: var(--color-bg-main);
+  font-family: var(--font-site, system-ui, sans-serif);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.font-display-title {
+  font-family: var(--font-display-site, Georgia, serif);
+}
+
+.hero-surface {
+  background: linear-gradient(180deg, #faf7f2 0%, #ffffff 100%);
+}

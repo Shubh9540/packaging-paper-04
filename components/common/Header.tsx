@@ -38,7 +38,10 @@ export function Header({ data }: HeaderProps) {
   );
 
   useEffect(() => {
-    const sectionLinks = data.navLinks.filter((l) => l.href.includes('#'));
+    const sectionHrefs = [
+      ...data.navLinks.filter((l) => l.href.includes('#')).map((l) => l.href),
+      ...(data.ctaHref.includes('#') ? [data.ctaHref] : []),
+    ];
 
     const updateActiveSection = () => {
       if (window.scrollY < 120) {
@@ -49,14 +52,14 @@ export function Header({ data }: HeaderProps) {
       const offset = 150;
       let currentHref = data.navLinks[0]?.href ?? '/';
 
-      for (const link of sectionLinks) {
-        const id = link.href.split('#')[1];
+      for (const href of sectionHrefs) {
+        const id = href.split('#')[1];
         if (!id) continue;
         const el = document.getElementById(id);
         if (!el) continue;
         const rect = el.getBoundingClientRect();
         if (rect.top <= offset && rect.bottom > offset) {
-          currentHref = link.href;
+          currentHref = href;
         }
       }
 
@@ -66,7 +69,7 @@ export function Header({ data }: HeaderProps) {
     updateActiveSection();
     window.addEventListener('scroll', updateActiveSection, { passive: true });
     return () => window.removeEventListener('scroll', updateActiveSection);
-  }, [data.navLinks]);
+  }, [data.navLinks, data.ctaHref]);
 
   return (
     <header className="sticky top-0 z-50 w-full bg-[var(--color-bg-main)] shadow-sm">
@@ -163,7 +166,11 @@ export function Header({ data }: HeaderProps) {
             <Link
               href={data.ctaHref}
               onClick={() => setActiveHref(data.ctaHref)}
-              className="inline-flex items-center gap-2 rounded-full bg-[var(--color-accent)] px-6 py-2.5 text-[14px] font-semibold text-white shadow-sm transition-all hover:opacity-90 shrink-0 whitespace-nowrap"
+              className={`inline-flex items-center gap-2 rounded-full px-6 py-2.5 text-[14px] font-semibold text-white shadow-sm transition-all shrink-0 whitespace-nowrap ${
+                activeHref === data.ctaHref
+                  ? 'bg-[var(--color-primary-deep)] ring-2 ring-[var(--color-accent)] ring-offset-2'
+                  : 'bg-[var(--color-accent)] hover:opacity-90'
+              }`}
             >
               <span>{data.ctaLabel}</span>
               <FiArrowRight size={15} className="shrink-0" />
@@ -215,7 +222,11 @@ export function Header({ data }: HeaderProps) {
                 setActiveHref(data.ctaHref);
                 setMobileOpen(false);
               }}
-              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[var(--color-accent)] px-6 py-3 text-base font-semibold text-white shadow-sm transition-opacity hover:opacity-90"
+              className={`inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3 text-base font-semibold text-white shadow-sm transition-all ${
+                activeHref === data.ctaHref
+                  ? 'bg-[var(--color-primary-deep)] ring-2 ring-[var(--color-accent)] ring-offset-2'
+                  : 'bg-[var(--color-accent)] hover:opacity-90'
+              }`}
             >
               <span>{data.ctaLabel}</span>
               <FiArrowRight size={16} className="shrink-0" />

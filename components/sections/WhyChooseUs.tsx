@@ -64,19 +64,9 @@ export function WhyChooseUs({ data }: WhyChooseUsProps) {
           {data.items.map((item, idx) => (
             <div
               key={`${item.id}-${idx}`}
-              className={`${
-                item.featured
-                  ? 'bg-[var(--color-bg-soft)]'
-                  : 'bg-[var(--color-card)]'
-              } border border-[var(--color-border)]/70 rounded-2xl p-6 text-center shadow-sm hover:shadow-md transition-shadow`}
+              className="bg-[var(--color-bg-soft)] border border-[var(--color-border)]/70 rounded-2xl p-6 text-center shadow-sm hover:shadow-md transition-shadow"
             >
-              <div
-                className={`w-20 h-20 rounded-full mx-auto mb-4 flex items-center justify-center ${
-                  item.featured
-                    ? 'bg-[#f5ebd9]'
-                    : 'bg-[var(--color-primary-soft)]'
-                }`}
-              >
+              <div className="w-20 h-20 rounded-full mx-auto mb-4 flex items-center justify-center bg-[#f5ebd9]">
                 {ICON_MAP[item.icon]}
               </div>
 
